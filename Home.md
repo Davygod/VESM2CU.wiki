@@ -47,6 +47,11 @@ Taktu mynd þegar PIR hreyfiskynjari fer í gang og sendu ljósmyndina á gmail 
    - Sjá líka [How to Use the Raspberry Pi Camera and PIR to Send Emails](https://maker.pro/raspberry-pi/tutorial/how-to-use-the-raspberry-pi-camera-to-send-emails)
    -->
 ---
+* [Svar: Myndband]()
+    * Svar: Kóði
+      '''
+      sdfd
+      '''
 
 ### Námsmat
 - Gefið er fyrir hvern þið fullt fyrir fullnægjandi lausn, hálft ef ábótavant.
