@@ -43,15 +43,16 @@ Taktu mynd þegar PIR hreyfiskynjari fer í gang og sendu ljósmyndina á gmail 
     - [How to Use the Raspberry Pi4 Camera and PIR Sensor to Send Emails](https://maker.pro/raspberry-pi/projects/how-to-use-the-raspberry-pi4-camera-and-pir-sensor-to-send-emails)
       1. Búðu til Gmail reikning og skráðu þig inn.
       1. Finndu “Allow less secure apps” to turn it on. <br> Now you can use your Gmail login info to receive emails containing Python code!
-   <!-- 
-   - Sjá líka [How to Use the Raspberry Pi Camera and PIR to Send Emails](https://maker.pro/raspberry-pi/tutorial/how-to-use-the-raspberry-pi-camera-to-send-emails)
-   -->
----
-* [Svar: Myndband]()
+      * [Svar: Myndband]()
     * Svar: Kóði
       '''
       sdfd
       '''
+   <!-- 
+   - Sjá líka [How to Use the Raspberry Pi Camera and PIR to Send Emails](https://maker.pro/raspberry-pi/tutorial/how-to-use-the-raspberry-pi-camera-to-send-emails)
+   -->
+---
+
 
 ### Námsmat
 - Gefið er fyrir hvern þið fullt fyrir fullnægjandi lausn, hálft ef ábótavant.
