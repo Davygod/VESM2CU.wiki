@@ -7,25 +7,36 @@ Einstaklingsverkefni
 Láttu LED blikka á brauðbretti með python kóða. Notaðu [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Examples/) með BCM númerakerfinu. Sjá t.d. [blink tutorial (notar BOARD)](https://raspberrypihq.com/making-a-led-blink-using-the-raspberry-pi-and-python/)
 
     * [Svar: Myndband fyrir Blikkandi ljós og GPIO](https://photos.google.com/share/AF1QipNI5BMS1oLpVPu26KQNOIBfwJEtt-CevgKzSNRNB3fKdRXGCcydyDOxMizIV_yBvg/photo/AF1QipPiyt2n1k6f10j2oNgs3Z9bzobc7_g-pDZ-FCjR?key=Wk9EM3o4aEUyMTlkTmIwVkdTV19DMnRIM0w1WlZn)
-    * Svar: Kóði:
-'''
-sdfd
-'''
+    * Svar: Kóði
+      '''
+      sdfd
+      '''
 
 1. PIR hreyfiskynjarinn **(4%)** <br>
 Notaðu PIR hreyfisyknjara til að kveikja á LED.
     - [Nánar um PIR (ath víxlaðu GND og Vc í PIR)](https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/overview)
     - [How to Interface a PIR Motion Sensor With Raspberry Pi GPIO](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio)
     - Yfirfarðu kóðann, tengdu víra rétt í PIR (finna datasheet), stilltu næmleika og timeout (hve lengi) á PIR, taktu linsu af PIR til að þrengja IR svið. 
+    * [Svar: Myndband]()
    
 1. Pi NoIR V2 Camera **(2%)** <br>
 Notaðu python og taktu mynd með 1024x768 upplausn (eða hærri) af sjálfum þér með Pi NoIR V2 myndavélinni tengda við RPi.   
    - **Varúð!** Slökktu fyrst á RPi þegar þú tengir myndavélina við Camera Serial Interface (CSI) á RPi. 
    - Sjá tutorial [Setting up the Pi NoIR Camera with Raspberry Pi](https://maker.pro/raspberry-pi/tutorial/how-to-interface-pi-noir-v2-camera-with-raspberry-pi)
+    * [Svar: Myndband]()
+    * Svar: Kóði
+      '''
+      sdfd
+      '''
   
 1. Pi NoIR V2 Camera **(2%)** <br>
 Taktu 5 sekúndu myndband með Pi NoIR V2 myndavélinni tengda við RPi og python   
    - [PiCamera documentation](https://picamera.readthedocs.io/en/release-1.13/)
+    * [Svar: Myndband]()
+    * Svar: Kóði
+      '''
+      sdfd
+      '''
 
 1. PIR og Pi Camera **(4%)** <br>
 Taktu mynd þegar PIR hreyfiskynjari fer í gang og sendu ljósmyndina á gmail netfang.
